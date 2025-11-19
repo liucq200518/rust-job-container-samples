@@ -1,0 +1,14 @@
+/target
+Cargo.lock
+.idea/
+.env
+cluster_example/
+tmp/
+*.DS_Store
+/ratch_db
+logs
+openspec
+.claude/
+/container_repo
+*.iml
+/.idea/
